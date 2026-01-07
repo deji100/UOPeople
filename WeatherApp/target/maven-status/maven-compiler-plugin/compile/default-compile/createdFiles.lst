@@ -1,0 +1,10 @@
+com\example\weather\WeatherApp$CurrentWeather.class
+com\example\weather\WeatherApp.class
+com\example\weather\WeatherApp$Forecast.class
+com\example\weather\WeatherApp$ForecastMain.class
+com\example\weather\WeatherApp$ApiResponses.class
+com\example\weather\WeatherApp$Main.class
+com\example\weather\WeatherApp$ForecastItem.class
+com\example\weather\WeatherApp$Sys.class
+com\example\weather\WeatherApp$Weather.class
+com\example\weather\WeatherApp$Wind.class
